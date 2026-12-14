@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="351px" height="501px" viewBox="0 0 351 501" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>路径 8备份</title>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#023FEE" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#023FEE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画框-2" transform="translate(-313, -586)" fill="url(#linearGradient-1)">
+            <polygon id="路径-8备份" transform="translate(488.212, 836.5) rotate(-90) translate(-488.212, -836.5)" points="556.362871 661.5 556.362871 752.576953 238.211953 749.96191 238.211953 924.826566 556.362871 924 556.362871 1011.5 738.211953 838.985325"></polygon>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1302px" height="775px" viewBox="0 0 1302 775" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>路径 8</title>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#75A0FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#75A0FF" offset="24.4687137%"></stop>
+            <stop stop-color="#1A49CF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画框" transform="translate(-323, -358)" fill="url(#linearGradient-1)">
+            <path d="M1384.37595,423.762315 L1384.37595,591.207389 C1238.26607,596.279761 1085.88986,594.677175 927.247295,586.399631 C768.604734,578.122086 567.188969,501.988876 323,358 L323,745.5 L323,1133 C572.447311,989.494992 773.863076,914.457821 927.247295,907.888485 C1080.63151,901.31915 1233.00773,900.812602 1384.37595,906.368842 L1384.37595,1067.23768 L1625,750.069272 L1384.37595,423.762315 Z" id="路径-8"></path>
+        </g>
+    </g>
+</svg>
