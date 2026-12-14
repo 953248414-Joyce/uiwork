@@ -1,4 +1,4 @@
-import{r as Ii,j as Cc}from"./index-CcInmk_S.js";/**
+import{r as Ii,j as Cc}from"./index-vc4pDu3F.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
